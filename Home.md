@@ -45,7 +45,29 @@ $  tree .
     └── test
         └── README
 ```
+これがプロジェクトの初期状態となる。このあと、src の下に CMakeLists.txt を置き、ソースファイルを置くディレクトリ hello_world とビルド用ディレクトリ build を作成する。
+```
+$ cd src
+$ mkdir hello_world build
+```
+CMakefileLists.txt の内容は以下のとおり。
+```
+$ cat CMakeLists.txt
+cmake_minimum_required(VERSION 2.8)
 
+project(hello_world C)
+
+add_executable(hello hello.c)
+$
+```
+このときのディレクトリ構成は
+```
+.
+├── CMakeLists.txt
+├── build
+└── hello_world
+    └── hello.c
+```
 
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
