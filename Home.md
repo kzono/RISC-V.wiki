@@ -25,76 +25,41 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
 
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
-SDK を使って hello world するには、 cmake を使うらしい。
+~~SDK を使って hello world するには、 cmake を使うらしい。~~
 
 　* [Kendryte K210 standalone SDK](https://github.com/kendryte/kendryte-standalone-sdk)
 
-このとき、K210 用ツールチェーンの場所を指定する必要がある。.vscode の launch.json を見ればわかる。
- * [（その２）M5StackをVSCODEとPlatformIOで開発する場合にはまったこと(LDF)](https://qiita.com/watarukato/items/455c74c625e178de385d)
-```
-$ cd （Platform.io で作成したプロジェクト）
-$  tree .
-.
-└── hello_world
-    ├── include
-    │   └── README
-    ├── lib
-    │   └── README
-    ├── platformio.ini
-    ├── src
-    └── test
-        └── README
-```
-これがプロジェクトの初期状態となる。このあと、src の下に CMakeLists.txt を置き、ソースファイルを置くディレクトリ hello_world とビルド用ディレクトリ build を作成する。
-```
-$ cd src
-$ mkdir hello_world build
-```
-CMakefileLists.txt の内容は以下のとおり。
-```
-$ cat CMakeLists.txt
-cmake_minimum_required(VERSION 2.8)
+VSCode と platform.io + kendryte-freertos-sdk だと、cmake は不要。ビルドに必要な情報は、.vscode 以下の
+ + c_cpp_properties.json
+ + extensions.json
+ + launch.json
 
-project(hello_world C)
-
-add_executable(hello hello.c)
-$
+に設定済み。なので、 src ディレクトリ以下にソースコードを追加するだけで、ビルドできる。
+src/hello.c を作り、 ctrl+shift+B を押すと、
+[実行するビルドタスクの選択]というリストが表示されるので、[PlatformIO:build hello_world] を選択する。
 ```
-このときのディレクトリ構成は
-```
-.
-├── CMakeLists.txt
-├── build
-└── hello.c
-```
-cmake を使って Makefile を作成する。
-```
-$ cd build
-$ cmake .. -DPROJ=hello_world -DTOOLCHAIN=~/.platformio/packages/toolchain-kendryte210/bin
--- The C compiler identification is GNU 7.4.0
--- Check for working C compiler: /usr/bin/cc
--- Check for working C compiler: /usr/bin/cc -- works
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Detecting C compile features
--- Detecting C compile features - done
--- Configuring done
--- Generating done
-CMake Warning:
-  Manually-specified variables were not used by the project:
+> Executing task in folder hello_world: platformio run <
 
-    PROJ
-    TOOLCHAIN
+Processing sipeed-maix-bit-mic (platform: kendryte210; board: sipeed-maix-bit-mic; framework: kendryte-standalone-sdk)
+-----------------------------------------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/kendryte210/sipeed-maix-bit-mic.html
+PLATFORM: Kendryte K210 1.1.1 > Sipeed MAIX BiT with Mic
+HARDWARE: K210 400MHz, 6MB RAM, 16MB Flash
+DEBUG: Current (iot-bus-jtag) External (iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, sipeed-rv-debugger, tumpa)
+PACKAGES: framework-kendryte-standalone-sdk 0.5.6, toolchain-kendryte210 8.2.0
+LDF: Library Dependency Finder -> http://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Checking size .pio/build/sipeed-maix-bit-mic/firmware.elf
+Memory Usage -> http://bit.ly/pio-memory-usage
+DATA:    [          ]   0.5% (used 31448 bytes from 6291456 bytes)
+PROGRAM: [          ]   0.3% (used 58038 bytes from 16777216 bytes)
+============ [SUCCESS] Took 0.35 seconds =========================
 
-
--- Build files have been written to: ~/Projects/embedded/RISC-V/Projects/hello_world/src/build
-$ ls 
-CMakeCache.txt  CMakeFiles/  Makefile  cmake_install.cmake
-$ make
-Scanning dependencies of target hello
-[ 50%] Building C object CMakeFiles/hello.dir/hello.c.o
-[100%] Linking C executable hello
-
+ターミナルはタスクで再利用されます、閉じるには任意のキーを押してください。
 ```
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
