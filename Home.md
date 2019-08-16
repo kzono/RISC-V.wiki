@@ -18,11 +18,15 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
  * Name：sample01
  *  Board： Sipeed MAIX Bit With Mic
  * Framework: Kendryte Standalone SDK
-![Sipeed_Maix_Platform_io](https://drive.google.com/drive/folders/1pUA6qQfe9sASqhLlIp_WHUQFO2K0h7Vz)
+
+[Sipeed_Maix_Bit_Suit](https://www.dropbox.com/home/%E9%9B%BB%E5%AD%90%E5%B7%A5%E4%BD%9C/RISC-V/Sipeed_Maix_Bit_Suit?preview=2019-08-1620-53-09_Sipeed_Maix_platform_io.png)
+
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
 SDK を使って hello world するには、 cmake を使うらしい。
+
 　* [Kendryte K210 standalone SDK](https://github.com/kendryte/kendryte-standalone-sdk)
+
 このとき、K210 用ツールチェーンの場所を指定する必要がある。.vscode の launch.json を見ればわかる。
  * [（その２）M5StackをVSCODEとPlatformIOで開発する場合にはまったこと(LDF)](https://qiita.com/watarukato/items/455c74c625e178de385d)
 ```
