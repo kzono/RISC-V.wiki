@@ -19,9 +19,9 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
  *  Board： Sipeed MAIX Bit With Mic
  * Framework: Kendryte Standalone SDK
 
-[Sipeed_Maix_Bit_Suit](https://www.dropbox.com/home/%E9%9B%BB%E5%AD%90%E5%B7%A5%E4%BD%9C/RISC-V/Sipeed_Maix_Bit_Suit?preview=2019-08-1620-53-09_Sipeed_Maix_platform_io.png)
+![2019-08-1620-53-09_Sipeed_Maix_platform_io](https://user-images.githubusercontent.com/5336084/63167799-51ed8680-c06d-11e9-939a-1eb93e9b74db.png)
 
-![Sipeed_Maix_Bit_Suit](https://www.dropbox.com/home/電子工作/RISC-V/Sipeed_Maix_Bit_Suit?preview=2019-08-1620-53-09_Sipeed_Maix_platform_io.png)
+
 
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
