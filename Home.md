@@ -13,6 +13,11 @@ ARM と違って、BSDライセンスなCPUであり、ライセンス料を払�
  * [M5StickV](https://www.switch-science.com/catalog/5700/)
 # 開発環境
 VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい。
-
+1. VSCode を起動
+1. [New Project]で新規プロジェクトを作成
+ * Name：sample01
+ *  Board： Sipeed MAIX Bit With Mic
+ * Framework: Kendryte Standalone SDK
+Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
