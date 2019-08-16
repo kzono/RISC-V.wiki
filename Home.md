@@ -3,4 +3,16 @@ PCのCPUはIntel一色（最近はAMDのryzen が頑張っている）、組み�
  * [Wikipedia RISC-V](https://ja.wikipedia.org/wiki/RISC-V)
 ARM と違って、BSDライセンスなCPUであり、ライセンス料を払わずにISA（命令セット）を使うことができる。
 
-また、マイコンからPC用までスケーラブルなアーキテクチャらしい。パタヘネ本第6版は、MIPSからRISC-Vへ置き換わったらしい。
+また、マイコンからPC用までスケーラブルなアーキテクチャらしい。ヘネパタ本第6版は、MIPSからRISC-Vへ置き換わったらしい。
+# Sipeed Maix Bit Suit
+ * [Sipeed MAix Bit Suit (液晶・カメラ付)](http://akizukidenshi.com/catalog/g/gM-14471/)
+秋月で上記のものを発見し、購入。SwitchScienceでは、シリーズとして
+ * [Sipeed Maixduino](https://www.switch-science.com/catalog/5707/)
+ * [Sipeed Maix Bit](https://www.switch-science.com/catalog/5702/)
+また、M5SticVというのもある。
+ * [M5StickV](https://www.switch-science.com/catalog/5700/)
+# 開発環境
+VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい。
+
+## 参考URL
+ * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
