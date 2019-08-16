@@ -61,5 +61,8 @@ PROGRAM: [          ]   0.3% (used 58038 bytes from 16777216 bytes)
 
 ターミナルはタスクで再利用されます、閉じるには任意のキーを押してください。
 ```
+実行ファイルは hello_world/.pio/build/sipeed-maix-bit-mic/firmware.elf である。
+これをデバイスのフラッシュメモリに書き込むには、kflash というツールを使う。
+ 
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
