@@ -65,9 +65,12 @@ $
 .
 ├── CMakeLists.txt
 ├── build
-└── hello_world
-    └── hello.c
+└── hello.c
 ```
-
+cmake を使って Makefile を作成する。
+```
+$ cd build
+$ cmake .. -DPROJ=hello_world -DTOOLCHAIN=~/.platformio/packages/toolchain-kendryte210/bin
+```
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
