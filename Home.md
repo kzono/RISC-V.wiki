@@ -15,7 +15,7 @@ ARM と違って、BSDライセンスなCPUであり、ライセンス料を払�
 VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい。
 1. VSCode を起動
 1. [New Project]で新規プロジェクトを作成
- * Name：sample01
+ * Name：hello_world
  *  Board： Sipeed MAIX Bit With Mic
  * Framework: Kendryte Standalone SDK
 
