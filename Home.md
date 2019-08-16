@@ -18,6 +18,7 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
  * Name：sample01
  *  Board： Sipeed MAIX Bit With Mic
  * Framework: Kendryte Standalone SDK
+
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
