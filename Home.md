@@ -71,6 +71,24 @@ cmake を使って Makefile を作成する。
 ```
 $ cd build
 $ cmake .. -DPROJ=hello_world -DTOOLCHAIN=~/.platformio/packages/toolchain-kendryte210/bin
+-- The C compiler identification is GNU 7.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    PROJ
+    TOOLCHAIN
+
+
+-- Build files have been written to: ~/Projects/embedded/RISC-V/Projects/hello_world/src/build
+
 ```
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
