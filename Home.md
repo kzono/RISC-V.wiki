@@ -33,7 +33,17 @@ SDK を使って hello world するには、 cmake を使うらしい。
  * [（その２）M5StackをVSCODEとPlatformIOで開発する場合にはまったこと(LDF)](https://qiita.com/watarukato/items/455c74c625e178de385d)
 ```
 $ cd （Platform.io で作成したプロジェクト）
-$ tree
+$  tree .
+.
+└── hello_world
+    ├── include
+    │   └── README
+    ├── lib
+    │   └── README
+    ├── platformio.ini
+    ├── src
+    └── test
+        └── README
 ```
 
 
