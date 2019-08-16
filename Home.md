@@ -18,13 +18,18 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
  * Name：sample01
  *  Board： Sipeed MAIX Bit With Mic
  * Framework: Kendryte Standalone SDK
-
+![Sipeed_Maix_Platform_io](https://drive.google.com/drive/folders/1pUA6qQfe9sASqhLlIp_WHUQFO2K0h7Vz)
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
 SDK を使って hello world するには、 cmake を使うらしい。
 　* [Kendryte K210 standalone SDK](https://github.com/kendryte/kendryte-standalone-sdk)
-このとき、K210 用ツールチェーンの場所を指定する必要がある。.vscode の library.json を見ればわかるらしい。
+このとき、K210 用ツールチェーンの場所を指定する必要がある。.vscode の launch.json を見ればわかる。
  * [（その２）M5StackをVSCODEとPlatformIOで開発する場合にはまったこと(LDF)](https://qiita.com/watarukato/items/455c74c625e178de385d)
+```
+$ cd （Platform.io で作成したプロジェクト）
+$ tree
+```
+
 
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
