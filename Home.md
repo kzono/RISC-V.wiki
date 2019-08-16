@@ -21,6 +21,8 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
 
 [Sipeed_Maix_Bit_Suit](https://www.dropbox.com/home/%E9%9B%BB%E5%AD%90%E5%B7%A5%E4%BD%9C/RISC-V/Sipeed_Maix_Bit_Suit?preview=2019-08-1620-53-09_Sipeed_Maix_platform_io.png)
 
+![Sipeed_Maix_Bit_Suit](https://www.dropbox.com/home/電子工作/RISC-V/Sipeed_Maix_Bit_Suit?preview=2019-08-1620-53-09_Sipeed_Maix_platform_io.png)
+
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
 SDK を使って hello world するには、 cmake を使うらしい。
