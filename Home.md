@@ -23,6 +23,8 @@ Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
 
 SDK を使って hello world するには、 cmake を使うらしい。
 　* [Kendryte K210 standalone SDK](https://github.com/kendryte/kendryte-standalone-sdk)
+このとき、K210 用ツールチェーンの場所を指定する必要がある。.vscode の library.json を見ればわかるらしい。
+ * [（その２）M5StackをVSCODEとPlatformIOで開発する場合にはまったこと(LDF)](https://qiita.com/watarukato/items/455c74c625e178de385d)
 
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
