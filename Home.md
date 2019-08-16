@@ -88,6 +88,12 @@ CMake Warning:
 
 
 -- Build files have been written to: ~/Projects/embedded/RISC-V/Projects/hello_world/src/build
+$ ls 
+CMakeCache.txt  CMakeFiles/  Makefile  cmake_install.cmake
+$ make
+Scanning dependencies of target hello
+[ 50%] Building C object CMakeFiles/hello.dir/hello.c.o
+[100%] Linking C executable hello
 
 ```
 ## 参考URL
