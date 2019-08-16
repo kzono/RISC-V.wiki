@@ -62,7 +62,60 @@ PROGRAM: [          ]   0.3% (used 58038 bytes from 16777216 bytes)
 ターミナルはタスクで再利用されます、閉じるには任意のキーを押してください。
 ```
 実行ファイルは hello_world/.pio/build/sipeed-maix-bit-mic/firmware.elf である。
-これをデバイスのフラッシュメモリに書き込むには、kflash というツールを使う。
- 
+これをデバイスのフラッシュメモリに書き込むには、kflash というツールを使う。kflash は見つからなかったが、試しにダウンロードを試みるとパッケージマネージャがネットからダウンロード＆インストールしてくれた。
+
+Ctrl+Shift+P でコマンドパレットを呼び出し、[PlatformIO:Upload] とすると
+```
+
+> Executing task in folder hello_world: platformio run --target upload <
+
+Processing sipeed-maix-bit-mic (platform: kendryte210; board: sipeed-maix-bit-mic; framework: kendryte-standalone-sdk)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PackageManager: Installing tool-kflash-kendryte210 @ ~0.9.1
+Downloading  [####################################]  100%
+Unpacking  [####################################]  100%
+tool-kflash-kendryte210 @ 0.9.1 has been successfully installed!
+PackageManager: Installing tool-openocd-kendryte @ ^1.203.0
+Downloading  [####################################]  100%          
+Unpacking  [####################################]  100%
+tool-openocd-kendryte @ 1.203.1 has been successfully installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/kendryte210/sipeed-maix-bit-mic.html
+PLATFORM: Kendryte K210 1.1.1 > Sipeed MAIX BiT with Mic
+HARDWARE: K210 400MHz, 6MB RAM, 16MB Flash
+DEBUG: Current (iot-bus-jtag) External (iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, sipeed-rv-debugger, tumpa)
+PACKAGES: tool-kflash-kendryte210 0.9.1, tool-openocd-kendryte 1.203.1 (2.3), framework-kendryte-standalone-sdk 0.5.6, toolchain-kendryte210 8.2.0
+LDF: Library Dependency Finder -> http://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 0 compatible libraries
+Scanning dependencies...
+No dependencies
+Checking size .pio/build/sipeed-maix-bit-mic/firmware.elf
+Memory Usage -> http://bit.ly/pio-memory-usage
+DATA:    [          ]   0.5% (used 31448 bytes from 6291456 bytes)
+PROGRAM: [          ]   0.3% (used 58038 bytes from 16777216 bytes)
+Configuring upload protocol...
+AVAILABLE: iot-bus-jtag, jlink, kflash, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, sipeed-rv-debugger, tumpa
+CURRENT: upload_protocol = kflash
+Looking for upload port...
+
+Warning! Please install `99-platformio-udev.rules`. 
+Mode details: https://docs.platformio.org/en/latest/faq.html#platformio-udev-rules
+
+Auto-detected: /dev/ttyUSB0
+Uploading .pio/build/sipeed-maix-bit-mic/firmware.bin
+[INFO] COM Port Selected Manually:  /dev/ttyUSB0 
+[INFO] Default baudrate is 115200 , later it may be changed to the value you set. 
+[INFO] Trying to Enter the ISP Mode... 
+*
+[INFO] Greeting Message Detected, Start Downloading ISP 
+[INFO] Selected Stage0 Baudrate:  1500000 
+[INFO] FT2232 mode 
+Downloading ISP: |=====================================================================================================================================================================================| 100.0% 62kiB/s
+[INFO] Booting From 0x80000000 
+[INFO] Wait For 0.1 second for ISP to Boot 
+[WARN] Timeout Error, retrying... 
+```
+
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
