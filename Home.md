@@ -20,5 +20,9 @@ VSCode に Platform.io 拡張をすると、k210 な環境ができるらしい�
  * Framework: Kendryte Standalone SDK
 
 Standalone は　OSなし版、OSあり版は kendryte-freertos-sdk を選ぶ。
+
+SDK を使って hello world するには、 cmake を使うらしい。
+　* [Kendryte K210 standalone SDK](https://github.com/kendryte/kendryte-standalone-sdk)
+
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
