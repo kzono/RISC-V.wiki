@@ -119,3 +119,15 @@ Downloading ISP: |==============================================================
 
 ## 参考URL
  * [Maixduino K210/RISC-V マイコンでメガドライブエミュレーターを動作させる](https://another.maple4ever.net/archives/2709/)
+
+ * [SiPEED MAixを動かしてみた](https://blog.boochow.com/article/sipeed-maix.html)
+ * [Sipeed M1 dockを動かしてみた](https://qiita.com/kitata9/items/37f39b91e2b007ff8cd5)
+ * [Sipeed社のMAix開発ボードによるロボット開発に向けた調査](http://watako-lab.com/2019/08/11/maix_robot_base/)
+ * [AIマイコン MAiXDUiNOを試してみた](https://www.cresco.co.jp/blog/entry/10093/)
+ * [Sipeed Maixduino を Arduino IDE で味見 ーエッジAI活用への道 4ー](https://homemadegarbage.com/ai04)
+ * [MacOSでSipeed Maixduinoを使って顔認識するまでの手順](https://kokensha.xyz/deeplearning/macos-sipeed-maixduino-face-detection/)
+ * [Sipeed M1w dock suit: RISC-VのエッジAI+IoT開発ボードで顔認識を試してみた](https://dev.classmethod.jp/hardware/sipeed-m1w-dan-dock-risc-v-aiot-board/)
+
+
+
+
