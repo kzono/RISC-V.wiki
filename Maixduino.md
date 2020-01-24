@@ -1,3 +1,6 @@
+# ことの起こり
+[Sipeed Maix bit suit（液晶・カメラ付き）](http://akizukidenshi.com/catalog/g/gM-14471/) ですらそのコスパの高さに驚愕したが、 Sipeed Maixduino は ESP32 が追加され、bluetooth/WiFi 機能がついても価格がほとんど変わらない！という（謎
+
 国内購入先
  + [switch science Sipeed Maixduino](https://www.switch-science.com/catalog/5707/)
  + [shigezone～深圳直送便～](https://www.tokyoradiodepart.co.jp/tenpo/view/47?viewmode=pc)
