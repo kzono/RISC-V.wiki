@@ -9,3 +9,23 @@ Amazon でも買えるが、おそらく shigezone さんが一番安い。な�
 
 基板がむき出しの [Sipeed Maixduino キット RISC-V AI + IoT用](https://jp.seeedstudio.com/Sipeed-Maixduino-Kit-for-RISC-V-AI-IoT-p-4047.html) 用にケースを設計し無料で公開してくださっているサイトを発見。素晴らしい！
 + [SiPEED Maixduino用やっつけケースを作ってみた（STLデータ公開有り）](https://kitto-yakudatsu.com/archives/7034)
+# デバイスの制御
+とりあえず、制御したいデバイスは
+ + RCサーボモータ
+ + 焦電センサ
+ + マイクロフォン
+ + スピーカー
+ + カメラ
+ + LCD
+といったところ。ボードがAIを意識しているので、カメラ、LCD,マイクロフォンが標準装備。監視カメラ的な使い方を想定しているので、カメラを動かすためのサーボモータとリモートからカメラの前にいる人と会話をするためのスピーカーを追加した。
+## RCサーボモータ
+制御対象のRCサーボは、パルス幅の長さでサーボの位置（角度）を制御する。
+ + []()
+ + []()
+ + []()
+
+制御するマイコン側ではペリフェラルのタイマのPWM機能を利用して、任意の Duty比のパルスを出力する。
+通常はマイコンメーカーがハードウェアマニュアルを公開しており、周辺機器のレジスタ構成や仕様がマニュアルに書かれている。
+Sipeed Maixduino についてはハードウェアマニュアルを探した。
+[Kendryte Standalone SDK Programming Guide](https://s3.cn-north-1.amazonaws.com.cn/dl.kendryte.com/documents/kendryte_standalone_programming_guide_20190311144158_en.pdf)
+が、それに近いものらしい。だが、ルネサスやSTMicro などと比較すると、レジスタ仕様などが明記されていない。
