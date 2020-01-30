@@ -49,4 +49,7 @@ pwm_init ( PWM_DEVICE_0 );
 pwm_set_frequency ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 200000 , 0.5);
 pwm_set_enable ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 1);
 ```
-###
+### タイマ割り込み
+ハードウェアタイマを使ってタイマ割り込みを起こし、割り込みハンドラを呼び出す場合には
+- knedryte-standalone-sdk/lib/drivers/include/timer.h
+を include して、割り込み発生時に呼び出したい関数をコールバック関数として登録する。
