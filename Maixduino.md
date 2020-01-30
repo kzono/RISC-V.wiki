@@ -49,6 +49,11 @@ pwm_init ( PWM_DEVICE_0 );
 pwm_set_frequency ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 200000 , 0.5);
 pwm_set_enable ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 1);
 ```
+デバイス番号とチャネル番号は pwm.h で定義されている。デバイスは 0,1,2 の３つまで、チャネル番号はそれぞれ 0〜3 の４つのうち一つを指定する。上記の例では周期が 200kHz, duty比が 0.5 ということ。
+
+fpioa の FUNC_TIMER0_TOGGLE1 がどこで定義されているのか調べる。
+
+
 ### タイマ割り込み
 ハードウェアタイマを使ってタイマ割り込みを起こし、割り込みハンドラを呼び出す場合には
 - knedryte-standalone-sdk/lib/drivers/include/timer.h
