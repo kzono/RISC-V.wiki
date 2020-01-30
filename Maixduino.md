@@ -26,6 +26,27 @@ Amazon でも買えるが、おそらく shigezone さんが一番安い。な�
 
 制御するマイコン側ではペリフェラルのタイマのPWM機能を利用して、任意の Duty比のパルスを出力する。
 通常はマイコンメーカーがハードウェアマニュアルを公開しており、周辺機器のレジスタ構成や仕様がマニュアルに書かれている。
-Sipeed Maixduino についてはハードウェアマニュアルを探した。
+Sipeed Maixduino についてはハードウェアマニュアルを探したが、見つけられなかった。
+
+発見できたのはプログラミングガイド。
 [Kendryte Standalone SDK Programming Guide](https://s3.cn-north-1.amazonaws.com.cn/dl.kendryte.com/documents/kendryte_standalone_programming_guide_20190311144158_en.pdf)
-が、それに近いものらしい。だが、ルネサスやSTMicro などと比較すると、レジスタ仕様などが明記されていない。
+だが、ルネサスやSTMicro などが提供しているハードウェアマニュアルと違い、レジスタ仕様などが明記されていない。
+タイマ制御ライブラリのAPIが提供されている。そして、そのライブラリのソースコードはgithub で公開されている。
+
+そちらのソースコードのコメントを読むと、レジスタ構成とそのレジスタの役割まではなんとなく読み取れた。しかし、ビット単位の機能の割付などはわからなかった。
+### ハードウェアPWM
+CPUを使わずに PWM 出力するには
+- knedryte-standalone-sdk/lib/drivers/include/pwm.h
+を include して、
++ pwm_init(pwm_device_number_t )
++ pwm_set_frequency(pwm_device_number_t, pwm_channel_number_t, double frequency, double duty)
++ pwm_set_enable(pwm_device_number_t, pwm_channel_number_t, int enable)
+```
+/∗ pwm0 pin0 output 200 KHz square wave with duty cycle of 0.5 ∗/
+/∗ Set IO13 as the output pin of PWM ∗/
+fpioa_set_function (13 , FUNC_TIMER0_TOGGLE1 );
+pwm_init ( PWM_DEVICE_0 );
+pwm_set_frequency ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 200000 , 0.5);
+pwm_set_enable ( PWM_DEVICE_0 , PWM_CHANNEL_1 , 1);
+```
+###
