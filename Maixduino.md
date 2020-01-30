@@ -58,3 +58,5 @@ fpioa の FUNC_TIMER0_TOGGLE1 がどこで定義されているのか調べる�
 ハードウェアタイマを使ってタイマ割り込みを起こし、割り込みハンドラを呼び出す場合には
 - knedryte-standalone-sdk/lib/drivers/include/timer.h
 を include して、割り込み発生時に呼び出したい関数をコールバック関数として登録する。
+### Maixduino のピン配置
+[maixduino pinout](http://acoptex.com/uploads/maixduino_pins.png)
