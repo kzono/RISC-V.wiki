@@ -60,3 +60,6 @@ fpioa の FUNC_TIMER0_TOGGLE1 がどこで定義されているのか調べる�
 を include して、割り込み発生時に呼び出したい関数をコールバック関数として登録する。
 ### Maixduino のピン配置
 [maixduino pinout](https://github.com/sipeed/sipeed_wiki/blob/master/en/maix/board/maixduino.md)(http://acoptex.com/uploads/maixduino_pins.png)
+## スピーカー
+Maixduino にはアンプが載っているので、スピーカーを繋げばなるらしい。
+- [maixPy オーディオサンプル](https://github.com/sipeed/MaixPy_scripts/blob/master/multimedia/audio/play_wav.py)
