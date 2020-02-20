@@ -60,6 +60,39 @@ fpioa の FUNC_TIMER0_TOGGLE1 がどこで定義されているのか調べる�
 を include して、割り込み発生時に呼び出したい関数をコールバック関数として登録する。
 ### Maixduino のピン配置
 [maixduino pinout](https://github.com/sipeed/sipeed_wiki/blob/master/en/maix/board/maixduino.md)(http://acoptex.com/uploads/maixduino_pins.png)
+### maixpy
+micropython でサーボモータを回すことができた。
+```
+
+from machine import Timer,PWM
+import time
+from board import board_info
+from fpioa_manager import fm
+
+
+tim = Timer(Timer.TIMER0, Timer.CHANNEL0, mode=Timer.MODE_PWM)
+ch = PWM(tim, freq=66.667, duty=10, pin=board_info.PIN10)  # Maixduino Digital 12
+center = 10
+tick = 0.05
+width = 7
+duty_min = center - width
+duty_max = center + width
+duty=0
+dir = True
+while True:
+    if dir:
+        duty += tick
+    else:
+        duty -= tick
+    if duty>duty_max:
+        duty = duty_max
+        dir = False
+    elif duty<duty_min:
+        duty = duty_min
+        dir = True
+    time.sleep(0.01)
+    ch.duty(duty)
+```
 ## スピーカー
 Maixduino にはアンプが載っているので、スピーカーを繋げばなるらしい。
 - [maixPy オーディオサンプル](https://github.com/sipeed/MaixPy_scripts/blob/master/multimedia/audio/play_wav.py)
